@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nathan Sheeran | IT Portfolio</title>
+<style>
+  /* General styles */
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f7f7f7; /* light background */
+    color: #333; /* dark text */
+    scroll-behavior: smooth;
+  }
+  a { color: #0077cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Navigation bar */
+  nav {
+    position: fixed;
+    width: 100%;
+    background-color: #444; /* dark grey nav */
+    top: 0;
+    left: 0;
+    padding: 10px 0;
+    z-index: 100;
+    text-align: center;
+  }
+  nav a {
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+    color: #fff;
+    transition: background 0.3s, color 0.3s;
+  }
+  nav a.active {
+    background-color: #888; /* lighter grey highlight */
+    border-radius: 4px;
+  }
+
+  /* Header */
+  header {
+    background-color: #ccc; /* light grey */
+    text-align: center;
+    padding: 120px 20px 60px;
+  }
+  header h1 { margin: 0; font-size: 3rem; color: #444; }
+  header p { margin-top: 10px; font-size: 1.2rem; color: #333; }
+
+  /* Main content */
+  main { max-width: 900px; margin: auto; padding: 20px; }
+  section { margin-bottom: 60px; scroll-margin-top: 80px; }
+  section h2 { color: #444; margin-bottom: 15px; border-bottom: 1px solid #ddd; padding-bottom: 5px; }
+  ul { padding-left: 1rem; }
+  li { margin-bottom: 10px; }
+
+  /* Collapsible projects */
+  .collapsible {
+    background-color: #eee;
+    cursor: pointer;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 1rem;
+    margin-bottom: 5px;
+  }
+  .active, .collapsible:hover { background-color: #ddd; }
+  .content {
+    padding: 0 15px;
+    display: none;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+  }
+
+  /* Footer */
+  footer { text-align: center; background-color: #444; color: #fff; padding: 20px; }
+
+  @media (max-width:600px) { nav a { display:block; margin:5px 0; } header h1 { font-size:2rem; } }
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#grant">Grant Award</a>
+  <a href="#publications">Publications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Nathan Sheeran</h1>
+  <p>Researcher | Proofreader</p>
+</header>
+
+<main>
+<section id="about">
+  <h2>About Me</h2>
+  <p>I hold a BSc in Zoology and an MSc in Biology, with PhD research focused on avian studies. Over the years, I have designed, led, and organized complex experiments, with a strong emphasis on data collection, statistical analysis and writing. My scientific background has honed my writing, editing, analytical thinking and problem-solving skills.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li><strong>Programming languages:</strong> R</li>
+    <li><strong>Tools:</strong> RStudio, PAST, Excel, Git</li>
+    <li><strong>Soft skills:</strong> Teamwork, problem solving, attention to detail, time management</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Research & Projects</h2>
+
+  <button class="collapsible"><strong>PhD Project: Species-specific foraging methods influence the dominance hierarchy in migrating waders</strong></button>
+  <div class="content">
+    <p><strong>Description:</strong></p>
+    <ul><li>Studied the effect of species-specific foraging methods on dominance hierarchies in migrating waders.</li></ul>
+    <p><strong>Technologies used:</strong></p>
+    <ul><li>RStudio</li><li>PAST</li><li>Database: Excel</li></ul>
+    <p><strong>My role:</strong></p>
+    <ul>
+      <li>Designed the experiment</li><li>Recruited students</li><li>Time management</li>
+      <li>Data collection and storage</li><li>Statistical analysis</li><li>Data visualization</li>
+      <li>Production of a scientific paper</li><li>Presentation at IWSG conference</li>
+    </ul>
+    <p><strong>Outcome:</strong></p>
+    <ul><li>Paper under review</li><li>Novel results regarding wader behaviours</li><li>Conference presentation</li></ul>
+  </div>
+
+  <button class="collapsible"><strong>Masters Project: The species-specific rate of mass gain in juvenile waders during southward migration under ad libitum feeding conditions</strong></button>
+  <div class="content">
+    <p><strong>Description:</strong></p>
+    <ul><li>Studied the species-specific rate of mass gain in juvenile waders during southward migration under ad libitum feeding conditions.</li></ul>
+    <p><strong>Technologies used:</strong></p>
+    <ul><li>RStudio</li><li>Database: Excel</li></ul>
+    <p><strong>My role:</strong></p>
+    <ul>
+      <li>Aided in collection of wild birds</li><li>Aided in care of birds</li>
+      <li>Data collection and storage</li><li>Statistical analysis</li><li>Masters thesis</li>
+    </ul>
+    <p><strong>Outcome:</strong></p>
+    <ul><li>Published scientific paper</li></ul>
+    <p><strong>Link:</strong></p>
+    <ul><li><a href="https://www.researchgate.net/publication/396906730_The_species-specific_rate_of_mass_gain_in_juvenile_waders_during_southward_migration_under_ad_libitum_feeding_conditions" target="_blank">ResearchGate Publication</a></li></ul>
+  </div>
+
+  <button class="collapsible"><strong>Bachelors Project: Daily behavioural differences of captive primates and meerkats and the identification of stereotypic behaviours</strong></button>
+  <div class="content">
+    <p><strong>Description:</strong></p>
+    <ul><li>Studied daily behavioural differences of captive primates and meerkats, including identification of stereotypic behaviours.</li></ul>
+    <p><strong>Technologies used:</strong></p>
+    <ul><li>RStudio</li><li>SPSS</li></ul>
+    <p><strong>My role:</strong></p>
+    <ul>
+      <li>Designed the experiment</li><li>Data collection and storage</li>
+      <li>Statistical analysis</li><li>Data visualization</li><li>BSc thesis</li>
+    </ul>
+    <p><strong>Outcome:</strong></p>
+    <ul><li>Completed Bachelors studies</li></ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2><strong>Education</strong></h2>
+  <ul>
+    <li>PhD studies (University of Gdańsk)</li>
+    <li>Masters (University of Gdańsk)</li>
+    <li>Bachelors degree (University College Cork)</li>
+  </ul>
+</section>
+
+<section id="grant">
+  <h2><strong>Grant Award</strong></h2>
+  <ul><li>Ugrant start awarded from the University of Gdańsk</li></ul>
+</section>
+
+<section id="publications">
+  <h2><strong>Publications</strong></h2>
+  <ul>
+    <li><a href="https://www.researchgate.net/publication/397436891_SPECIES-SPECIFIC_FORAGING_METHODS_INFLUENCE_THE_DOMINANCE_HIERARCHY_IN_MIGRATING_WADERS" target="_blank">Poster presented at IWSG</a></li>
+    <li><a href="https://www.researchgate.net/publication/396906730_The_species-specific_rate_of_mass_gain_in_juvenile_waders_during_southward_migration_under_ad_libitum_feeding_conditions" target="_blank">Co-author on published paper</a></li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:nathan1sheeran@gmail.com">nathan1sheeran@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com/nathan1sheeran">github.com/nathan1sheeran</a></p>
+  <p>ResearchGate: <a href="https://www.researchgate.net/profile/Nathan-Sheeran?ev=hdr_xprf">Nathan Sheeran</a></p>
+</section>
+
+</main>
+
+<footer>
+  &copy; 2025 Nathan Sheeran
+</footer>
+
+<script>
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('nav a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 90;
+    if(scrollY >= sectionTop) { current = section.getAttribute('id'); }
+  });
+  navLinks.forEach(link => { link.classList.remove('active'); if(link.getAttribute('href') === '#' + current){ link.classList.add('active'); } });
+});
+
+// Collapsible projects
+const collapsibles = document.querySelectorAll(".collapsible");
+collapsibles.forEach(button => {
+  button.addEventListener("click", function() {
+    this.classList.toggle("active");
+    const content = this.nextElementSibling;
+    content.style.display = (content.style.display === "block") ? "none" : "block";
+  });
+});
+</script>
+</body>
+</html>
